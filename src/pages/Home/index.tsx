@@ -28,7 +28,7 @@ export function HomePage() {
   <Page>
     <h1>Nathan Chau</h1>
     <Body>Software Engineer</Body>
-    <Body>Currently building event management solutions @&nbsp;<Link href="https://gatsby.events/" target="_blank" className="colored-text">Gatsby Labs</Link></Body>
+    <Body>Currently building the next generation of CRM @&nbsp;<Link href="https://lightfield.com/" target="_blank" className="colored-text">Lightfield</Link></Body>
     <Footer />
   </Page>
   )
